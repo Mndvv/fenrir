@@ -2,8 +2,8 @@
 #include "debug.h"
 
 void cmd_r0rt1z2(const char *arg, void *data, unsigned int sz) {
-    video_printf("r0rt1z2 was here...\n");
-    fastboot_info("pwned by r0rt1z2");
+    video_printf("r0rt1z2 was here...\nStark was here...\n");
+    fastboot_info("pwned by r0rt1z2, Fenrir for Rock/Stone V1.0");
     fastboot_okay("");
 }
 
